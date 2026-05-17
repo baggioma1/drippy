@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Drippy Customs | Vancouver's #1 Ceramic Coating, Tinting & Vinyl Wrap</title>
+<meta name="description" content="Vancouver's premier automotive styling shop. Expert ceramic coating, window tinting, vinyl wrap, PPF, and detailing. Serving Metro Vancouver & the Lower Mainland."/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "surface-container-lowest": "#0e0e0e",
+          "surface-container-low": "#1c1b1b",
+          "surface-container": "#201f1f",
+          "surface-container-high": "#2a2a2a",
+          "surface-container-highest": "#353534",
+          "surface-variant": "#353534",
+          "surface-dim": "#131313",
+          "surface-bright": "#393939",
+          "surface": "#131313",
+          "background": "#131313",
+          "on-background": "#e5e2e1",
+          "on-surface": "#e5e2e1",
+          "on-surface-variant": "#bec7d3",
+          "outline": "#88929d",
+          "outline-variant": "#3e4851",
+          "primary": "#93ccff",
+          "on-primary": "#003351",
+          "primary-container": "#00aaff",
+          "primary-fixed": "#cce5ff",
+          "primary-fixed-dim": "#93ccff",
+          "on-primary-fixed": "#001d31",
+          "secondary": "#c8c6c5",
+          "on-secondary": "#313030",
+          "secondary-container": "#474746",
+          "tertiary": "#ffb875",
+          "on-tertiary": "#4b2800",
+          "tertiary-container": "#ed8902",
+          "error": "#ffb4ab",
+          "inverse-surface": "#e5e2e1",
+          "inverse-on-surface": "#313030",
+          "inverse-primary": "#006398",
+        },
+        borderRadius: {
+          DEFAULT: "0.25rem",
+          lg: "0.5rem",
+          xl: "0.75rem",
+          full: "9999px",
+        },
+        spacing: {
+          "margin-mobile": "16px",
+          "margin-desktop": "64px",
+          "section-gap": "120px",
+          gutter: "24px",
+          base: "8px",
+        },
+        fontFamily: {
+          display: ["Bebas Neue", "sans-serif"],
+          "headline-lg": ["Bebas Neue", "sans-serif"],
+          "headline-md": ["Bebas Neue", "sans-serif"],
+          "body-lg": ["Inter", "sans-serif"],
+          "body-md": ["Inter", "sans-serif"],
+          "label-caps": ["Inter", "sans-serif"],
+        },
+        fontSize: {
+          display: ["80px", { lineHeight: "80px", letterSpacing: "0.02em", fontWeight: "400" }],
+          "headline-lg": ["48px", { lineHeight: "48px", letterSpacing: "0.02em", fontWeight: "400" }],
+          "headline-lg-mobile": ["36px", { lineHeight: "36px", fontWeight: "400" }],
+          "headline-md": ["32px", { lineHeight: "32px", fontWeight: "400" }],
+          "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+          "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+          "label-caps": ["12px", { lineHeight: "16px", letterSpacing: "0.1em", fontWeight: "700" }],
+        },
+      },
+    },
+  };
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  html { scroll-behavior: smooth; }
+  .glow-primary { box-shadow: 0 0 20px rgba(147, 204, 255, 0.4); }
+  .glow-primary:hover { box-shadow: 0 0 30px rgba(147, 204, 255, 0.6); }
+  .card-border-top { border-top: 2px solid #00aaff; }
+  .nav-link-active { color: #93ccff; border-bottom: 2px solid #93ccff; padding-bottom: 4px; }
+  input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-bottom-color: #93ccff;
+  }
+  .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+  .faq-item.open .faq-answer { max-height: 300px; }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+  .faq-icon { transition: transform 0.3s ease; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-up { animation: fadeUp 0.7s ease forwards; }
+  .gallery-img { transition: transform 0.4s ease, filter 0.4s ease; }
+  .gallery-img:hover { transform: scale(1.03); filter: brightness(1.1); }
+</style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased">
+
+<!-- ═══════════════════════════ NAV ═══════════════════════════ -->
+<nav id="navbar" class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/20 shadow-[0px_4px_20px_rgba(147,204,255,0.1)] transition-all duration-300">
+  <div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop h-20 flex items-center justify-between">
+    <!-- Logo -->
+    <a href="#" class="flex items-center">
+      <svg width="180" height="48" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+        <text x="0" y="44" font-family="Bebas Neue, sans-serif" font-size="38" font-weight="bold" fill="#00AAFF" letter-spacing="-1">DRIPPY CUSTOMS</text>
+        <path d="M10 50 Q 50 60 90 50 T 170 50" stroke="#00AAFF" stroke-width="2.5" fill="none" opacity="0.5"/>
+      </svg>
+    </a>
+    <!-- Desktop Nav -->
+    <ul class="hidden md:flex items-center space-x-6">
+      <li><a href="#" class="nav-link-active font-label-caps text-label-caps uppercase tracking-widest transition-all">Home</a></li>
+      <li><a href="#services" class="text-on-surface-variant hover:text-primary font-label-caps text-label-caps uppercase tracking-widest transition-colors">Services</a></li>
+      <li><a href="#gallery" class="text-on-surface-variant hover:text-primary font-label-caps text-label-caps uppercase tracking-widest transition-colors">Gallery</a></li>
+      <li><a href="#reviews" class="text-on-surface-variant hover:text-primary font-label-caps text-label-caps uppercase tracking-widest transition-colors">Reviews</a></li>
+      <li><a href="#faq" class="text-on-surface-variant hover:text-primary font-label-caps text-label-caps uppercase tracking-widest transition-colors">FAQ</a></li>
+      <li><a href="#about" class="text-on-surface-variant hover:text-primary font-label-caps text-label-caps uppercase tracking-widest transition-colors">About</a></li>
+      <li><a href="#contact" class="text-on-surface-variant hover:text-primary font-label-caps text-label-caps uppercase tracking-widest transition-colors">Contact</a></li>
+    </ul>
+    <!-- CTA -->
+    <div class="flex items-center gap-4">
+      <a href="tel:6729658088" class="hidden lg:block font-body-md text-on-surface-variant hover:text-primary transition-colors">672-965-8088</a>
+      <a href="#contact" class="bg-primary-container text-on-primary font-label-caps text-label-caps py-3 px-6 rounded-DEFAULT uppercase tracking-widest glow-primary transition-all hover:bg-primary">
+        BOOK NOW
+      </a>
+      <!-- Mobile menu button -->
+      <button id="menu-btn" class="md:hidden text-on-surface-variant" aria-label="Open menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </div>
+  <!-- Mobile Nav Drawer -->
+  <div id="mobile-menu" class="hidden md:hidden bg-surface-container-low border-t border-outline-variant/20 px-margin-mobile py-6">
+    <ul class="flex flex-col gap-4">
+      <li><a href="#" class="text-primary font-label-caps text-label-caps uppercase tracking-widest">Home</a></li>
+      <li><a href="#services" class="text-on-surface-variant font-label-caps text-label-caps uppercase tracking-widest">Services</a></li>
+      <li><a href="#gallery" class="text-on-surface-variant font-label-caps text-label-caps uppercase tracking-widest">Gallery</a></li>
+      <li><a href="#reviews" class="text-on-surface-variant font-label-caps text-label-caps uppercase tracking-widest">Reviews</a></li>
+      <li><a href="#faq" class="text-on-surface-variant font-label-caps text-label-caps uppercase tracking-widest">FAQ</a></li>
+      <li><a href="#about" class="text-on-surface-variant font-label-caps text-label-caps uppercase tracking-widest">About</a></li>
+      <li><a href="#contact" class="text-on-surface-variant font-label-caps text-label-caps uppercase tracking-widest">Contact</a></li>
+      <li><a href="tel:6729658088" class="text-primary font-body-md">672-965-8088</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+<section class="relative min-h-screen flex items-center bg-black overflow-hidden pt-20">
+  <div class="absolute inset-0">
+    <video
+      id="hero-video"
+      class="w-full h-full object-cover"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+    >
+      <source src="https://videos.pexels.com/video-files/6157983/6157983-hd_1920_1080_30fps.mp4" type="video/mp4"/>
+    </video>
+    <div class="absolute inset-0 bg-gradient-to-r from-black via-black/70 to-transparent"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+  </div>
+  <div class="relative z-10 w-full max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+    <div class="max-w-3xl">
+      <p class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-4">Vancouver's Premier Auto Styling Studio</p>
+      <h1 class="font-display text-[48px] md:text-display text-white uppercase leading-none mb-6 drop-shadow-2xl">
+        Vancouver's #1<br/>
+        <span class="text-primary">Ceramic Coating,<br/>Tinting & Vinyl Wrap</span>
+      </h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl">
+        Expert results. Honest pricing. Serving Metro Vancouver & the Lower Mainland with premium automotive styling and protection.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="#contact" class="bg-primary-container text-on-primary font-label-caps text-label-caps py-4 px-8 text-center rounded-DEFAULT uppercase tracking-widest glow-primary transition-all flex items-center justify-center gap-2 hover:bg-primary">
+          Get a Free Quote
+          <span class="material-symbols-outlined">arrow_forward</span>
+        </a>
+        <a href="#gallery" class="border border-outline text-white font-label-caps text-label-caps py-4 px-8 text-center rounded-DEFAULT uppercase tracking-widest hover:bg-primary/10 hover:border-primary transition-all">
+          View Our Work
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-on-surface-variant/50 animate-bounce">
+    <span class="font-label-caps text-label-caps uppercase tracking-widest">Scroll</span>
+    <span class="material-symbols-outlined">keyboard_arrow_down</span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ TRUST BADGES ═══════════════════════════ -->
+<section class="py-12 bg-surface-container-lowest border-y border-outline-variant/30">
+  <div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-70">
+    <div class="flex items-center gap-2 text-on-surface-variant font-label-caps text-label-caps uppercase tracking-widest">
+      <span class="material-symbols-outlined text-primary">verified</span> Licensed &amp; Insured
+    </div>
+    <div class="flex items-center gap-2 text-on-surface-variant font-label-caps text-label-caps uppercase tracking-widest">
+      <span class="material-symbols-outlined text-primary">workspace_premium</span> Gtechniq Certified
+    </div>
+    <div class="flex items-center gap-2 text-on-surface-variant font-label-caps text-label-caps uppercase tracking-widest">
+      <span class="material-symbols-outlined text-primary">shield</span> XPEL Authorized
+    </div>
+    <div class="flex items-center gap-2 text-on-surface-variant font-label-caps text-label-caps uppercase tracking-widest">
+      <span class="material-symbols-outlined text-primary">gavel</span> BC Legal Tints
+    </div>
+    <div class="flex items-center gap-2 text-on-surface-variant font-label-caps text-label-caps uppercase tracking-widest">
+      <span class="material-symbols-outlined text-primary">star</span> 5-Star Rated
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ SHOWREEL + LEAD CAPTURE ═══════════════════════════ -->
+<section id="showreel" class="relative overflow-hidden bg-black py-section-gap">
+  <img src="hero.jpg" alt="Drippy Customs" class="absolute inset-0 w-full h-full object-cover opacity-75"/>
+  <div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black"></div>
+  <div class="relative z-10 max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center">
+    <p class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-4">Precision. Every Time.</p>
+    <h2 class="font-display text-[48px] md:text-display text-white uppercase leading-none drop-shadow-2xl mb-4">The Drippy Standard</h2>
+    <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl">Fill in a few details and we'll get back to you shortly.</p>
+    <form id="lead-form" onsubmit="handleLeadSubmit(event)" class="w-full max-w-4xl">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+        <div class="text-left">
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Your Name</label>
+          <input type="text" required placeholder="" class="w-full bg-black/40 backdrop-blur-sm border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors placeholder:text-on-surface-variant/40"/>
+        </div>
+        <div class="text-left">
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Phone or Email</label>
+          <input type="text" required placeholder="" class="w-full bg-black/40 backdrop-blur-sm border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors placeholder:text-on-surface-variant/40"/>
+        </div>
+        <div class="text-left">
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Vehicle</label>
+          <input type="text" required placeholder="e.g. Tesla Model 3" class="w-full bg-black/40 backdrop-blur-sm border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors placeholder:text-on-surface-variant/40"/>
+        </div>
+        <div class="text-left">
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Service</label>
+          <select required class="w-full bg-black/40 backdrop-blur-sm border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors appearance-none">
+            <option value="" disabled selected class="bg-black text-on-surface-variant">Select a service...</option>
+            <option value="ceramic" class="bg-black">Ceramic Coating</option>
+            <option value="tint" class="bg-black">Window Tinting</option>
+            <option value="wrap" class="bg-black">Vinyl Wrap</option>
+            <option value="ppf" class="bg-black">PPF</option>
+            <option value="detail" class="bg-black">Detailing</option>
+            <option value="unsure" class="bg-black">Not Sure</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit" class="inline-flex items-center gap-2 font-label-caps text-label-caps text-on-primary py-4 px-10 rounded-DEFAULT uppercase tracking-widest glow-primary transition-all hover:bg-primary" style="background-color:#00aaff;">
+        Get My Free Quote <span class="material-symbols-outlined">arrow_forward</span>
+      </button>
+    </form>
+    <div id="lead-success" class="hidden text-center py-4">
+      <span class="material-symbols-outlined text-primary block mb-2" style="font-size:48px">check_circle</span>
+      <p class="font-headline-md text-headline-md text-white uppercase">We'll be in touch shortly!</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ SERVICES ═══════════════════════════ -->
+<section id="services" class="py-section-gap bg-background">
+  <div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="mb-16">
+      <p class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-3">What We Do</p>
+      <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white uppercase">Our Services</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+      <!-- Ceramic Coating -->
+      <div class="bg-surface-container card-border-top p-8 rounded-DEFAULT group hover:bg-surface-container-high transition-colors">
+        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-primary">water_drop</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md text-white uppercase mb-3">Ceramic Coating</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+          Enhance and protect your car's exterior with ceramic coating, offering long-lasting gloss, water repellency, and defence against UV rays, oxidation, and contaminants. Gtechniq certified application.
+        </p>
+        <ul class="space-y-2 mb-8">
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary text-sm" style="font-size:16px">check</span> Crystal Serum Ultra
+          </li>
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary text-sm" style="font-size:16px">check</span> C1 Smart Fabric
+          </li>
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary text-sm" style="font-size:16px">check</span> Wheel Coating
+          </li>
+        </ul>
+      </div>
+      <!-- Window Tinting -->
+      <div class="bg-surface-container card-border-top p-8 rounded-DEFAULT group hover:bg-surface-container-high transition-colors">
+        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-primary">wb_sunny</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md text-white uppercase mb-3">Window Tinting</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+          Improve privacy, reduce glare, and block harmful UV rays with premium window tints, available in various shades to enhance style and comfort. BC-legal installs with a lifetime warranty.
+        </p>
+        <ul class="space-y-2 mb-8">
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary" style="font-size:16px">check</span> Ceramic IR Film
+          </li>
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary" style="font-size:16px">check</span> Dyed &amp; Carbon
+          </li>
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary" style="font-size:16px">check</span> Windshield Tinting
+          </li>
+        </ul>
+      </div>
+      <!-- Vinyl Wrap -->
+      <div class="bg-surface-container card-border-top p-8 rounded-DEFAULT group hover:bg-surface-container-high transition-colors">
+        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-primary">format_paint</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md text-white uppercase mb-3">Vinyl Wrap</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+          Transform your car with a high-quality vinyl wrap, available in a wide range of colours and finishes — matte, satin, gloss, chrome, and colour-shift. Fully reversible and paint-safe.
+        </p>
+        <ul class="space-y-2 mb-8">
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary" style="font-size:16px">check</span> Full Vehicle Wraps
+          </li>
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary" style="font-size:16px">check</span> Partial / Accents
+          </li>
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary" style="font-size:16px">check</span> 3M &amp; Avery Films
+          </li>
+        </ul>
+      </div>
+      <!-- PPF -->
+      <div class="bg-surface-container card-border-top p-8 rounded-DEFAULT group hover:bg-surface-container-high transition-colors">
+        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-primary">security</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md text-white uppercase mb-3">Paint Protection Film</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+          Shield your vehicle's paint with clear or coloured PPF, providing superior protection against rock chips, scratches, and environmental damage — while maintaining a flawless finish. XPEL authorized installer.
+        </p>
+        <ul class="space-y-2 mb-8">
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary" style="font-size:16px">check</span> XPEL Ultimate Plus
+          </li>
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary" style="font-size:16px">check</span> Full Front Kits
+          </li>
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary" style="font-size:16px">check</span> Custom Coverage
+          </li>
+        </ul>
+      </div>
+      <!-- Detailing -->
+      <div class="bg-surface-container card-border-top p-8 rounded-DEFAULT group hover:bg-surface-container-high transition-colors">
+        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-primary">auto_awesome</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md text-white uppercase mb-3">Auto Detailing</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+          Restore your car's flawless finish with paint correction and professional detailing — eliminating swirl marks, scratches, and imperfections for a showroom-quality shine.
+        </p>
+        <ul class="space-y-2 mb-8">
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary" style="font-size:16px">check</span> Paint Correction
+          </li>
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary" style="font-size:16px">check</span> Interior Detail
+          </li>
+          <li class="flex items-center gap-2 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">
+            <span class="material-symbols-outlined text-primary" style="font-size:16px">check</span> Machine Polish
+          </li>
+        </ul>
+      </div>
+      <!-- CTA Card: Combined -->
+      <div class="p-8 rounded-DEFAULT flex flex-col justify-between" style="background: linear-gradient(135deg, #00aaff15 0%, #003351 100%); border: 1px solid #00aaff40;">
+        <div>
+          <h3 class="font-headline-md text-headline-md text-white uppercase mb-3">Ready to Book?</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant mb-8">
+            Know what you need? Get a firm quote fast. Not sure? Book a free consultation and we'll find the right fit for your vehicle and budget.
+          </p>
+        </div>
+        <div class="flex flex-col gap-3">
+          <a href="#contact" class="text-on-primary font-label-caps text-label-caps py-3 px-8 text-center rounded-DEFAULT uppercase tracking-widest glow-primary transition-all hover:bg-primary" style="background-color: #00aaff;">
+            Get a Quote
+          </a>
+          <a href="#contact" class="font-label-caps text-label-caps py-3 px-8 text-center rounded-DEFAULT uppercase tracking-widest transition-all hover:bg-white/10" style="border: 1px solid rgba(255,255,255,0.6); color: rgba(255,255,255,0.9);">
+            Free Consultation
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ PROCESS ═══════════════════════════ -->
+<section class="py-section-gap bg-surface-container-lowest">
+  <div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="mb-16">
+      <p class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-3">How It Works</p>
+      <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white uppercase">Our Process</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center gap-4">
+          <span class="font-display text-[64px] text-primary/20 leading-none">01</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md text-white uppercase">Book &amp; Consult</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">Tell us about your vehicle and goals. We'll recommend the right package and give you a firm quote — no surprises.</p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center gap-4">
+          <span class="font-display text-[64px] text-primary/20 leading-none">02</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md text-white uppercase">Prep &amp; Decon</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">Every job starts with a thorough wash, iron decontamination, and paint inspection. Clean surfaces are the foundation of lasting results.</p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center gap-4">
+          <span class="font-display text-[64px] text-primary/20 leading-none">03</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md text-white uppercase">Expert Application</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">Our certified technicians apply your chosen service with precision. No shortcuts, no rush — only professional-grade results.</p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center gap-4">
+          <span class="font-display text-[64px] text-primary/20 leading-none">04</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md text-white uppercase">Inspection &amp; Delivery</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">We inspect every panel under professional lighting before you pick up. You leave with a vehicle that looks better than the day it left the factory.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ GALLERY ═══════════════════════════ -->
+<section id="gallery" class="py-section-gap bg-background">
+  <div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="mb-16">
+      <p class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-3">Our Work</p>
+      <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white uppercase">Gallery</h2>
+    </div>
+    <div class="columns-2 md:columns-3 lg:columns-4 gap-gutter space-y-gutter">
+      <div class="relative overflow-hidden rounded-DEFAULT break-inside-avoid"><img src="https://drippycustoms.ca/wp-content/uploads/2025/02/IMG_0784.jpeg" alt="Drippy Customs work" class="w-full object-cover gallery-img"/></div>
+      <div class="relative overflow-hidden rounded-DEFAULT break-inside-avoid"><img src="https://drippycustoms.ca/wp-content/uploads/2025/02/IMG_3056.jpeg" alt="Drippy Customs work" class="w-full object-cover gallery-img"/></div>
+      <div class="relative overflow-hidden rounded-DEFAULT break-inside-avoid"><img src="https://drippycustoms.ca/wp-content/uploads/2025/02/IMG_6373-1.jpeg" alt="Drippy Customs work" class="w-full object-cover gallery-img"/></div>
+      <div class="relative overflow-hidden rounded-DEFAULT break-inside-avoid"><img src="https://drippycustoms.ca/wp-content/uploads/2025/02/IMG_1566.jpeg" alt="Drippy Customs work" class="w-full object-cover gallery-img"/></div>
+      <div class="relative overflow-hidden rounded-DEFAULT break-inside-avoid"><img src="https://drippycustoms.ca/wp-content/uploads/2025/02/IMG_1759.jpeg" alt="Drippy Customs work" class="w-full object-cover gallery-img"/></div>
+      <div class="relative overflow-hidden rounded-DEFAULT break-inside-avoid"><img src="https://drippycustoms.ca/wp-content/uploads/2025/02/IMG_4943.jpeg" alt="Drippy Customs work" class="w-full object-cover gallery-img"/></div>
+      <div class="relative overflow-hidden rounded-DEFAULT break-inside-avoid"><img src="https://drippycustoms.ca/wp-content/uploads/2025/02/IMG_6824.jpeg" alt="Drippy Customs work" class="w-full object-cover gallery-img"/></div>
+      <div class="relative overflow-hidden rounded-DEFAULT break-inside-avoid"><img src="https://drippycustoms.ca/wp-content/uploads/2025/02/IMG_5131.jpeg" alt="Drippy Customs work" class="w-full object-cover gallery-img"/></div>
+      <div class="relative overflow-hidden rounded-DEFAULT break-inside-avoid"><img src="https://drippycustoms.ca/wp-content/uploads/2025/02/IMG_2216.jpeg" alt="Drippy Customs work" class="w-full object-cover gallery-img"/></div>
+      <div class="relative overflow-hidden rounded-DEFAULT break-inside-avoid"><img src="https://drippycustoms.ca/wp-content/uploads/2025/02/IMG_1692.jpeg" alt="Drippy Customs work" class="w-full object-cover gallery-img"/></div>
+      <div class="relative overflow-hidden rounded-DEFAULT break-inside-avoid"><img src="https://drippycustoms.ca/wp-content/uploads/2025/02/IMG_2484.jpeg" alt="Drippy Customs work" class="w-full object-cover gallery-img"/></div>
+    </div>
+    <div class="mt-10 text-center flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="https://drippycustoms.ca/gallery/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-primary-container text-on-primary font-label-caps text-label-caps py-3 px-8 rounded-DEFAULT uppercase tracking-widest glow-primary transition-all hover:bg-primary" style="background-color:#00aaff;">
+        <span class="material-symbols-outlined">photo_library</span> View Full Gallery
+      </a>
+      <a href="https://www.instagram.com/drippycustoms604" target="_blank" rel="noopener" class="inline-flex items-center gap-2 border border-outline text-on-surface-variant font-label-caps text-label-caps py-3 px-8 rounded-DEFAULT uppercase tracking-widest hover:border-primary hover:text-primary transition-all">
+        <span class="material-symbols-outlined">photo_camera</span> @drippycustoms604
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ REVIEWS ═══════════════════════════ -->
+<section id="reviews" class="py-section-gap bg-surface-container-lowest">
+  <div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="mb-16">
+      <p class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-3">What Clients Say</p>
+      <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white uppercase">5-Star Reviews</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+      <!-- Review 1 -->
+      <div class="bg-surface-container p-8 rounded-DEFAULT border border-outline-variant/30 flex flex-col justify-between">
+        <div>
+          <div class="flex gap-1 mb-4">
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+          </div>
+          <p class="font-body-md text-body-md text-on-surface-variant mb-6 italic">
+            "Deepak was great to work with. What I loved is that he is not pushy. He was upfront about his price, which was very reasonable. His attention to detail and perfectionist approach really shows in the final result."
+          </p>
+        </div>
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="font-label-caps text-label-caps text-white uppercase tracking-widest">Shahraz Kassam</p>
+            <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Aug 2024</p>
+          </div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+        </div>
+      </div>
+      <!-- Review 2 -->
+      <div class="bg-surface-container p-8 rounded-DEFAULT border border-outline-variant/30 flex flex-col justify-between">
+        <div>
+          <div class="flex gap-1 mb-4">
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+          </div>
+          <p class="font-body-md text-body-md text-on-surface-variant mb-6 italic">
+            "Drippy's Garage did a fantastic job on my 2020 Civic Type R. I got the 20% tint on the hatchback and rear passenger windows. Very professional with the installation process and had great customer service."
+          </p>
+        </div>
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="font-label-caps text-label-caps text-white uppercase tracking-widest">Nolan Chan</p>
+            <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Jul 2024 · 2020 Civic Type R</p>
+          </div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+        </div>
+      </div>
+      <!-- Review 3 -->
+      <div class="bg-surface-container p-8 rounded-DEFAULT border border-outline-variant/30 flex flex-col justify-between">
+        <div>
+          <div class="flex gap-1 mb-4">
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings:'FILL' 1">star</span>
+          </div>
+          <p class="font-body-md text-body-md text-on-surface-variant mb-6 italic">
+            "I had a great experience at Drippy's! Deepak made me feel very at home and is a great professional at what he does."
+          </p>
+        </div>
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="font-label-caps text-label-caps text-white uppercase tracking-widest">Ricky Puaar</p>
+            <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Jan 2025</p>
+          </div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+        </div>
+      </div>
+    </div>
+    <div class="mt-10 flex flex-wrap gap-6 items-center justify-center">
+      <div class="flex items-center gap-3 bg-surface-container px-6 py-4 rounded-DEFAULT border border-outline-variant/30">
+        <span class="font-display text-[48px] text-primary leading-none">4.9</span>
+        <div>
+          <div class="flex gap-1 mb-1">
+            <span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings:'FILL' 1;font-size:16px">star</span>
+            <span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings:'FILL' 1;font-size:16px">star</span>
+            <span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings:'FILL' 1;font-size:16px">star</span>
+            <span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings:'FILL' 1;font-size:16px">star</span>
+            <span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings:'FILL' 1;font-size:16px">star</span>
+          </div>
+          <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Google Rating</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3 bg-surface-container px-6 py-4 rounded-DEFAULT border border-outline-variant/30">
+        <span class="font-display text-[48px] text-primary leading-none">200+</span>
+        <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Verified<br/>Reviews</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+<section id="about" class="py-section-gap bg-background">
+  <div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+    <div>
+      <p class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-3">Who We Are</p>
+      <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white uppercase mb-6">Built for Car People, By Car People</h2>
+      <p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+        Drippy Customs was founded in Vancouver by a team of automotive enthusiasts who were tired of settling for mediocre results. We built the shop we always wanted — one where every install is treated like it's going on our own car.
+      </p>
+      <p class="font-body-md text-body-md text-on-surface-variant mb-8">
+        We're XPEL authorized and Gtechniq certified, which means our installs meet manufacturer standards for warranty coverage. We only use professional-grade materials and industry-proven processes — no consumer products, no shortcuts.
+      </p>
+      <div class="grid grid-cols-2 gap-6 mb-8">
+        <div>
+          <p class="font-display text-[48px] text-primary leading-none">500+</p>
+          <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Vehicles Completed</p>
+        </div>
+        <div>
+          <p class="font-display text-[48px] text-primary leading-none">5yr</p>
+          <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Avg. Experience</p>
+        </div>
+        <div>
+          <p class="font-display text-[48px] text-primary leading-none">100%</p>
+          <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Satisfaction Rate</p>
+        </div>
+        <div>
+          <p class="font-display text-[48px] text-primary leading-none">2</p>
+          <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Certified Brands</p>
+        </div>
+      </div>
+    </div>
+    <div class="relative">
+      <img src="https://drippycustoms.ca/wp-content/uploads/2025/02/986EA692-B6F4-431E-9394-FE05F2136715-scaled.jpg"
+           alt="Drippy Customs branded experience"
+           class="w-full rounded-DEFAULT object-cover"
+           style="border: 1px solid #00aaff30;"/>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ FAQ ═══════════════════════════ -->
+<section id="faq" class="py-section-gap bg-surface-container-lowest">
+  <div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="mb-16">
+      <p class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-3">Got Questions?</p>
+      <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white uppercase">FAQ</h2>
+    </div>
+    <div class="max-w-3xl space-y-1" id="faq-list">
+      <div class="faq-item bg-surface-container rounded-DEFAULT border border-outline-variant/30 overflow-hidden">
+        <button class="faq-trigger w-full flex items-center justify-between p-6 text-left">
+          <span class="font-headline-md text-[20px] text-white uppercase">How long does ceramic coating last?</span>
+          <span class="material-symbols-outlined text-primary faq-icon flex-shrink-0">add</span>
+        </button>
+        <div class="faq-answer px-6">
+          <p class="font-body-md text-body-md text-on-surface-variant pb-6">
+            Depending on the product tier, ceramic coatings last anywhere from 3 to 9+ years with proper maintenance. Gtechniq Crystal Serum Ultra, our flagship coating, carries a 9-year warranty when applied by a certified installer like us. Regular maintenance washes and annual inspections will keep it performing at its best.
+          </p>
+        </div>
+      </div>
+      <div class="faq-item bg-surface-container rounded-DEFAULT border border-outline-variant/30 overflow-hidden">
+        <button class="faq-trigger w-full flex items-center justify-between p-6 text-left">
+          <span class="font-headline-md text-[20px] text-white uppercase">What window tint shades are legal in BC?</span>
+          <span class="material-symbols-outlined text-primary faq-icon flex-shrink-0">add</span>
+        </button>
+        <div class="faq-answer px-6">
+          <p class="font-body-md text-body-md text-on-surface-variant pb-6">
+            In BC, front side windows must allow at least 70% light transmission (VLT). Rear side and back windows have no legal limit. Windshield tinting is only permitted in the top 75mm (AS-1 line). We always verify compliance and will advise you on the darkest legal shade for your vehicle.
+          </p>
+        </div>
+      </div>
+      <div class="faq-item bg-surface-container rounded-DEFAULT border border-outline-variant/30 overflow-hidden">
+        <button class="faq-trigger w-full flex items-center justify-between p-6 text-left">
+          <span class="font-headline-md text-[20px] text-white uppercase">Can I wash my car after ceramic coating?</span>
+          <span class="material-symbols-outlined text-primary faq-icon flex-shrink-0">add</span>
+        </button>
+        <div class="faq-answer px-6">
+          <p class="font-body-md text-body-md text-on-surface-variant pb-6">
+            After application, ceramic coatings require 7 days to fully cure. During this time, avoid washing or getting the car wet. After the cure period, we recommend two-bucket hand washes or touchless washes. Avoid brush-based automatic car washes and harsh alkaline cleaners to preserve the coating's hydrophobic properties.
+          </p>
+        </div>
+      </div>
+      <div class="faq-item bg-surface-container rounded-DEFAULT border border-outline-variant/30 overflow-hidden">
+        <button class="faq-trigger w-full flex items-center justify-between p-6 text-left">
+          <span class="font-headline-md text-[20px] text-white uppercase">How much does a vinyl wrap cost?</span>
+          <span class="material-symbols-outlined text-primary faq-icon flex-shrink-0">add</span>
+        </button>
+        <div class="faq-answer px-6">
+          <p class="font-body-md text-body-md text-on-surface-variant pb-6">
+            Pricing depends on vehicle size, film type, and coverage. A full wrap on a sedan typically starts around $3,000–$4,500 CAD using standard cast vinyl. Premium colour-shift, chrome, or textured films cost more. Partial wraps and accents start at $500+. Contact us for a free quote specific to your vehicle.
+          </p>
+        </div>
+      </div>
+      <div class="faq-item bg-surface-container rounded-DEFAULT border border-outline-variant/30 overflow-hidden">
+        <button class="faq-trigger w-full flex items-center justify-between p-6 text-left">
+          <span class="font-headline-md text-[20px] text-white uppercase">Do you offer a warranty?</span>
+          <span class="material-symbols-outlined text-primary faq-icon flex-shrink-0">add</span>
+        </button>
+        <div class="faq-answer px-6">
+          <p class="font-body-md text-body-md text-on-surface-variant pb-6">
+            Yes. All our services come with a workmanship warranty. Ceramic coatings carry manufacturer warranties (up to 9 years for Crystal Serum Ultra). XPEL PPF carries a 10-year manufacturer warranty. Window tint films carry a lifetime warranty against bubbling, peeling, and discoloration.
+          </p>
+        </div>
+      </div>
+      <div class="faq-item bg-surface-container rounded-DEFAULT border border-outline-variant/30 overflow-hidden">
+        <button class="faq-trigger w-full flex items-center justify-between p-6 text-left">
+          <span class="font-headline-md text-[20px] text-white uppercase">How long does the job take?</span>
+          <span class="material-symbols-outlined text-primary faq-icon flex-shrink-0">add</span>
+        </button>
+        <div class="faq-answer px-6">
+          <p class="font-body-md text-body-md text-on-surface-variant pb-6">
+            Window tinting is usually a same-day service (2–4 hours). Ceramic coating takes 1–3 days depending on prep work required. A full vinyl wrap typically takes 3–5 business days. PPF installation varies by coverage but averages 2–4 days. We'll give you a firm timeline when you book.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ CONTACT / QUOTE ═══════════════════════════ -->
+<section id="contact" class="py-section-gap bg-background">
+  <div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-16">
+    <!-- Info -->
+    <div>
+      <p class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-3">Get In Touch</p>
+      <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white uppercase mb-6">Book Your Free Quote</h2>
+      <p class="font-body-lg text-body-lg text-on-surface-variant mb-10">
+        Tell us about your vehicle and what you're looking for. We'll get back to you within a few hours with a firm quote and available booking slots.
+      </p>
+      <div class="space-y-6">
+        <div class="flex items-start gap-4">
+          <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+            <span class="material-symbols-outlined text-primary" style="font-size:20px">phone</span>
+          </div>
+          <div>
+            <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-1">Phone / Text</p>
+            <a href="tel:6729658088" class="font-body-lg text-body-lg text-white hover:text-primary transition-colors">672-965-8088</a>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+            <span class="material-symbols-outlined text-primary" style="font-size:20px">photo_camera</span>
+          </div>
+          <div>
+            <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-1">Instagram</p>
+            <a href="https://www.instagram.com/drippycustoms604" target="_blank" rel="noopener" class="font-body-lg text-body-lg text-white hover:text-primary transition-colors">@drippycustoms604</a>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+            <span class="material-symbols-outlined text-primary" style="font-size:20px">location_on</span>
+          </div>
+          <div>
+            <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-1">Service Area</p>
+            <p class="font-body-lg text-body-lg text-white">Metro Vancouver &amp; Lower Mainland, BC</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+            <span class="material-symbols-outlined text-primary" style="font-size:20px">schedule</span>
+          </div>
+          <div>
+            <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-1">Hours</p>
+            <p class="font-body-md text-body-md text-white">Mon–Fri: 8AM – 6PM</p>
+            <p class="font-body-md text-body-md text-white">Sat: 9AM – 4PM</p>
+            <p class="font-body-md text-body-md text-on-surface-variant">Sun: Closed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Form -->
+    <div class="bg-surface-container p-8 rounded-DEFAULT border border-outline-variant/30">
+
+      <!-- Toggle -->
+      <div class="flex mb-8 rounded-DEFAULT overflow-hidden border border-outline-variant/40">
+        <button id="tab-quote" onclick="switchTab('quote')" class="flex-1 py-3 font-label-caps text-label-caps uppercase tracking-widest transition-all text-on-primary" style="background-color:#00aaff;">
+          Get a Quote
+        </button>
+        <button id="tab-consult" onclick="switchTab('consult')" class="flex-1 py-3 font-label-caps text-label-caps uppercase tracking-widest transition-all text-on-surface-variant hover:text-white">
+          Free Consultation
+        </button>
+      </div>
+
+      <!-- Quote Form -->
+      <form id="quote-form" class="space-y-6" onsubmit="handleFormSubmit(event)">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">First Name</label>
+            <input type="text" required placeholder="" class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors"/>
+          </div>
+          <div>
+            <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Last Name</label>
+            <input type="text" required placeholder="" class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors"/>
+          </div>
+        </div>
+        <div>
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Email</label>
+          <input type="email" required placeholder="" class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors"/>
+        </div>
+        <div>
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Phone (optional)</label>
+          <input type="tel" placeholder="" class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors"/>
+        </div>
+        <div>
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Your Vehicle</label>
+          <input type="text" required placeholder="e.g. Tesla Model 3" class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors placeholder:text-on-surface-variant/40"/>
+        </div>
+        <div>
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Service</label>
+          <select required class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors appearance-none">
+            <option value="" disabled selected>Select a service...</option>
+            <option value="ceramic">Ceramic Coating</option>
+            <option value="tint">Window Tinting</option>
+            <option value="wrap">Vinyl Wrap</option>
+            <option value="ppf">Paint Protection Film (PPF)</option>
+            <option value="detail">Auto Detailing</option>
+            <option value="combo">Combination / Not Sure</option>
+          </select>
+        </div>
+        <div>
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Additional Details</label>
+          <textarea rows="3" placeholder="Anything else we should know..." class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors placeholder:text-on-surface-variant/40 resize-none"></textarea>
+        </div>
+        <button type="submit" class="w-full text-on-primary font-label-caps text-label-caps py-4 px-8 rounded-DEFAULT uppercase tracking-widest glow-primary transition-all hover:bg-primary" style="background-color:#00aaff;">
+          Send Quote Request
+        </button>
+      </form>
+
+      <!-- Consultation Form -->
+      <form id="consult-form" class="space-y-6 hidden" onsubmit="handleFormSubmit(event)">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">First Name</label>
+            <input type="text" required placeholder="" class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors"/>
+          </div>
+          <div>
+            <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Last Name</label>
+            <input type="text" required placeholder="" class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors"/>
+          </div>
+        </div>
+        <div>
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Email</label>
+          <input type="email" required placeholder="" class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors"/>
+        </div>
+        <div>
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Phone (optional)</label>
+          <input type="tel" placeholder="" class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors"/>
+        </div>
+        <div>
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">Your Vehicle</label>
+          <input type="text" required placeholder="e.g. Tesla Model 3" class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors placeholder:text-on-surface-variant/40"/>
+        </div>
+        <div>
+          <label class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest block mb-2">What are you looking to do?</label>
+          <textarea rows="4" placeholder="Tell us about your goals — we'll recommend the best options for your vehicle and budget." class="w-full bg-surface-container-lowest border-0 border-b border-outline text-white font-body-md text-body-md py-3 px-0 focus:border-primary transition-colors placeholder:text-on-surface-variant/40 resize-none"></textarea>
+        </div>
+        <button type="submit" class="w-full text-on-primary font-label-caps text-label-caps py-4 px-8 rounded-DEFAULT uppercase tracking-widest transition-all hover:opacity-90" style="background-color:#1a3a50; border: 1px solid rgba(255,255,255,0.3);">
+          Book Free Consultation
+        </button>
+      </form>
+
+      <!-- Success -->
+      <div id="form-success" class="hidden text-center py-8">
+        <span class="material-symbols-outlined text-primary block mb-4" style="font-size:48px">check_circle</span>
+        <h3 class="font-headline-md text-headline-md text-white uppercase mb-2">Request Sent!</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">We'll be in touch within a few hours. Talk soon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<footer class="bg-surface-container-lowest border-t-2 border-primary-container py-section-gap" style="border-top-color:#00aaff;">
+  <div class="max-w-screen-2xl mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
+    <div class="flex flex-col gap-6">
+      <a href="#" class="flex items-center">
+        <svg width="160" height="44" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="44" font-family="Bebas Neue, sans-serif" font-size="38" font-weight="bold" fill="#00AAFF" letter-spacing="-1">DRIPPY CUSTOMS</text>
+          <path d="M10 50 Q 50 60 90 50 T 170 50" stroke="#00AAFF" stroke-width="2.5" fill="none" opacity="0.5"/>
+        </svg>
+      </a>
+      <p class="font-body-md text-body-md text-on-surface-variant">
+        Vancouver's premier destination for high-end automotive styling, protection, and detailing. We treat every vehicle like it's our own.
+      </p>
+      <p class="font-body-md text-body-md text-on-surface-variant">
+        Call us: <a href="tel:6729658088" class="text-primary font-bold hover:underline">672-965-8088</a>
+      </p>
+    </div>
+    <div class="flex flex-col gap-4">
+      <h4 class="font-label-caps text-label-caps text-white uppercase tracking-widest">Services</h4>
+      <a href="#services" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">Ceramic Coating</a>
+      <a href="#services" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">Window Tinting</a>
+      <a href="#services" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">Vinyl Wrap</a>
+      <a href="#services" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">PPF</a>
+      <a href="#services" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">Detailing</a>
+    </div>
+    <div class="flex flex-col gap-4">
+      <h4 class="font-label-caps text-label-caps text-white uppercase tracking-widest">Company</h4>
+      <a href="#about" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">About Us</a>
+      <a href="#gallery" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">Gallery</a>
+      <a href="#reviews" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">Reviews</a>
+      <a href="#faq" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">FAQ</a>
+      <a href="#contact" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">Contact</a>
+    </div>
+    <div class="flex flex-col gap-4">
+      <h4 class="font-label-caps text-label-caps text-white uppercase tracking-widest">Connect</h4>
+      <a href="https://www.instagram.com/drippycustoms604" target="_blank" rel="noopener" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md flex items-center gap-2">
+        <span class="material-symbols-outlined" style="font-size:18px">photo_camera</span> Instagram
+      </a>
+      <a href="#" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">Facebook</a>
+      <a href="#" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">TikTok</a>
+      <a href="#" class="text-on-surface-variant hover:text-white transition-colors font-body-md text-body-md">YouTube</a>
+    </div>
+  </div>
+  <div class="mt-16 text-center font-label-caps text-label-caps text-on-surface-variant/40">
+    © 2025 DRIPPY CUSTOMS VANCOUVER. ALL RIGHTS RESERVED.
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  document.getElementById('menu-btn').addEventListener('click', () => {
+    document.getElementById('mobile-menu').classList.toggle('hidden');
+  });
+
+  // Close mobile menu on link click
+  document.querySelectorAll('#mobile-menu a').forEach(link => {
+    link.addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.add('hidden');
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-trigger').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Navbar scroll effect
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('navbar');
+    if (window.scrollY > 60) {
+      nav.classList.add('shadow-[0px_4px_30px_rgba(147,204,255,0.2)]');
+    } else {
+      nav.classList.remove('shadow-[0px_4px_30px_rgba(147,204,255,0.2)]');
+    }
+  });
+
+  // Active nav highlight on scroll
+  const sections = ['services', 'gallery', 'reviews', 'faq', 'about', 'contact'];
+  const navLinks = document.querySelectorAll('nav ul.hidden a, nav ul.flex a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(id => {
+      const el = document.getElementById(id);
+      if (el && window.scrollY >= el.offsetTop - 120) current = id;
+    });
+    navLinks.forEach(link => {
+      link.classList.remove('nav-link-active', 'text-primary');
+      if (link.getAttribute('href') === `#${current}`) {
+        link.classList.add('nav-link-active');
+      }
+    });
+  });
+
+  // Form submit handler
+  function handleFormSubmit(e) {
+    e.preventDefault();
+    document.getElementById('quote-form').classList.add('hidden');
+    document.getElementById('form-success').classList.remove('hidden');
+  }
+
+  function switchTab(tab) {
+    const quoteForm = document.getElementById('quote-form');
+    const consultForm = document.getElementById('consult-form');
+    const tabQuote = document.getElementById('tab-quote');
+    const tabConsult = document.getElementById('tab-consult');
+
+    if (tab === 'quote') {
+      quoteForm.classList.remove('hidden');
+      consultForm.classList.add('hidden');
+      tabQuote.style.backgroundColor = '#00aaff';
+      tabQuote.classList.add('text-on-primary');
+      tabQuote.classList.remove('text-on-surface-variant');
+      tabConsult.style.backgroundColor = '';
+      tabConsult.classList.remove('text-on-primary');
+      tabConsult.classList.add('text-on-surface-variant');
+    } else {
+      consultForm.classList.remove('hidden');
+      quoteForm.classList.add('hidden');
+      tabConsult.style.backgroundColor = '#00aaff';
+      tabConsult.classList.add('text-on-primary');
+      tabConsult.classList.remove('text-on-surface-variant');
+      tabQuote.style.backgroundColor = '';
+      tabQuote.classList.remove('text-on-primary');
+      tabQuote.classList.add('text-on-surface-variant');
+    }
+  }
+
+  function handleLeadSubmit(e) {
+    e.preventDefault();
+    document.getElementById('lead-form').classList.add('hidden');
+    document.getElementById('lead-success').classList.remove('hidden');
+  }
+</script>
+
+<!-- ═══════════════════════════ MOBILE STICKY CTA ═══════════════════════════ -->
+<div id="mobile-cta" class="md:hidden fixed bottom-0 left-0 right-0 z-50 flex border-t border-outline-variant/40" style="background:#0e0e0e;">
+  <a href="tel:6729658088" class="flex-1 flex items-center justify-center gap-2 py-4 font-label-caps text-label-caps text-white uppercase tracking-widest border-r border-outline-variant/40 active:bg-surface-container transition-colors">
+    <span class="material-symbols-outlined text-primary" style="font-size:20px">phone</span> Call Now
+  </a>
+  <a href="#contact" class="flex-1 flex items-center justify-center gap-2 py-4 font-label-caps text-label-caps text-on-primary uppercase tracking-widest active:opacity-80 transition-opacity" style="background-color:#00aaff;">
+    <span class="material-symbols-outlined" style="font-size:20px">calendar_month</span> Book Now
+  </a>
+</div>
+
+<style>
+  /* prevent footer from being hidden behind mobile CTA bar */
+  @media (max-width: 767px) {
+    footer { padding-bottom: 80px; }
+  }
+</style>
+</body>
+</html>
